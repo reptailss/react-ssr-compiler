@@ -1,0 +1,12 @@
+{
+  "ignore": [
+    "logs",
+    "swagger-build",
+    "files",
+    "dist",
+    "client",
+    "ssr-client-build",
+    "ssr-server-build",
+    ".cache"
+  ]
+}

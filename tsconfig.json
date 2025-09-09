@@ -1,0 +1,87 @@
+{
+	"compilerOptions": {
+		"target": "ES2017",
+		"module": "commonjs",
+		"rootDir": ".",
+		"sourceMap": true,
+		"outDir": "dist",
+		"esModuleInterop": true,
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+		"forceConsistentCasingInFileNames": true,
+		"strict": true,
+		"strictNullChecks": true,
+		"strictFunctionTypes": true,
+		"skipLibCheck": true,
+		"baseUrl": ".",
+		"declaration": true,
+		"emitDeclarationOnly": false,
+		"resolveJsonModule": true,
+		"declarationDir": "dist/types",
+		"preserveConstEnums": true,
+		"allowJs": true,
+		"checkJs": false,
+		"types": [
+			"node"
+		],
+		"paths": {
+			"@modules/*": [
+				"src/server/modules/*"
+			],
+			"@db/*": [
+				"src/server/db/*"
+			],
+			"@compiler/*": [
+				"src/compiler/*"
+			],
+			"@config/*": [
+				"src/config/*"
+			],
+			"@routes/*": [
+				"src/routes/*"
+			],
+			"@files/*": [
+				"src/files/*"
+			],
+			"@helpers/*": [
+				"src/helpers/*"
+			],
+			"@plugins/*": [
+				"src/plugins/*"
+			],
+			"@writer/*": [
+				"src/writer/*"
+			],
+			"@virtualModules/*": [
+				"src/virtualModules/*"
+			],
+			"@manifest/*": [
+				"src/manifest/*"
+			]
+		},
+		"plugins": [
+			{
+				"transform": "typescript-transform-paths"
+			},
+			{
+				"transform": "typescript-transform-paths",
+				"afterDeclarations": true
+			}
+		],
+		"jsx": "react"
+	},
+	"ts-node": {
+		"require": [
+			"tsconfig-paths/register"
+		]
+	},
+	"include": [
+		"src",
+		"commands",
+		"index.ts",
+		"src/global.d.ts"
+	],
+	"exclude": [
+		"example"
+	]
+}
